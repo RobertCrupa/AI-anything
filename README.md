@@ -6,7 +6,7 @@
 
 ### Video Knowledge is Trapped
 
-YouTube contains millions of programming tutorials, but this knowledge is:
+YouTube contains millions of tutorials, but this knowledge is:
 
 1. **Inaccessible to AI assistants** — AI agents cannot watch videos
 2. **Time-consuming to extract** — A 10-minute video takes 10 minutes to watch

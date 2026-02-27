@@ -1,12 +1,11 @@
----
 name: youtube-to-skill
-description: Transform YouTube programming tutorials into verified, actionable agent skills
+description: Transform YouTube tutorials into verified, actionable agent skills
 ---
 
 # YouTube to Skill
 
-Turn a YouTube programming tutorial into a reliable skill by extracting the transcript,
-verifying current best practices, and generating a structured `SKILL.md`.
+Turn any YouTube tutorial into a reliable skill by extracting the transcript,
+verifying current guidance, and generating a structured `SKILL.md`.
 
 ## Prerequisites
 - Python 3.10+ with `pip`.
@@ -63,26 +62,27 @@ If all caption methods fail, run Whisper on downloaded audio and note that the
 transcript is machine-generated.
 
 ## Identify
-Scan the transcript to identify:
-- Languages and versions.
-- Frameworks and libraries.
-- APIs, cloud services, and CLIs.
-- Tooling commands, configuration files, and environment variables.
+Scan the transcript to identify domain elements:
+- Tools, libraries, frameworks, or services.
+- Methods, procedures, or protocols.
+- Inputs, outputs, and artifacts.
+- Versions, constraints, and environment requirements.
 
-Capture each technology with any version mentioned and the context where it is
-used (setup, build, runtime, deployment).
+Capture each element with the context where it is used (setup, execution,
+verification, or troubleshooting).
 
 ## Verify
-1. For each library or framework, use Context7 to fetch current documentation.
-2. If Context7 coverage is missing, use WebFetch to retrieve official docs.
-3. Compare tutorial commands to current docs and mark any drift.
-4. Ask the user how to handle drift (update, warn, or skip) when unclear.
+1. For each tool, library, or process, use Context7 to fetch current
+   documentation (or official docs via WebFetch when Context7 lacks coverage).
+2. Compare tutorial steps to current guidance and mark any drift.
+3. Ask the user how to handle drift (update, warn, or skip) when unclear.
 
 Always prefer current, supported guidance and explicitly note any deviations
 from the tutorial.
 
 ## Transform
-Convert narrative video content into imperative instructions. Use this mapping:
+Convert narrative video content into imperative, testable instructions. Use this
+mapping:
 
 | Video phrasing | Skill output |
 | --- | --- |

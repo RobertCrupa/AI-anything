@@ -16,7 +16,7 @@ Good:
 ```yaml
 ---
 name: youtube-to-skill
-description: Transform YouTube programming tutorials into verified agent skills
+description: Transform YouTube tutorials into verified agent skills
 ---
 ```
 

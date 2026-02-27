@@ -1,7 +1,7 @@
 # Reference
 
-This document supports the "YouTube to Skill" workflow with deeper guidance
-on analysis, verification, and transformation patterns.
+This document supports the "YouTube to Skill" workflow with deeper guidance on
+analysis, verification, and transformation patterns across any tutorial domain.
 
 ## Skill discovery reminders
 - Skills activate when the description matches the user intent; keep it
@@ -11,14 +11,13 @@ on analysis, verification, and transformation patterns.
 - Descriptions should mention the source (YouTube), the outcome (skill), and
   the verification step.
 
-## Technology identification patterns
-- Language detection: scan for `pip`, `npm`, `cargo`, `go`, `dotnet`, or
-  project file names (`package.json`, `pyproject.toml`).
-- Framework detection: watch for imports, CLI commands, or config files
-  (`next.config.js`, `vite.config.ts`, `django-admin`).
-- Service detection: cloud provider CLIs (`aws`, `gcloud`, `az`), SDK imports,
-  or environment variables.
-- Version signals: `@`, `==`, `>=`, `node 20`, or explicit release notes.
+## Domain identification patterns
+- Tooling and libraries: watch for CLI calls, package names, or imports.
+- Processes and methods: note procedural steps (setup, execution, verification,
+  troubleshooting) and any required order.
+- Services and platforms: note CLIs, dashboards, SDKs, and environment
+  variables.
+- Version signals: explicit numbers, constraints (`>=`, `==`), or dated docs.
 
 ## Verification playbook
 1. List every library or service mentioned.
