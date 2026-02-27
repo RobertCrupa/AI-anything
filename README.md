@@ -39,7 +39,8 @@ This skill automates the transformation pipeline:
 
 ### 1. Extract
 
-Pulls transcripts from YouTube using captions API (with Whisper fallback):
+Pulls transcripts from YouTube using captions API (with Whisper fallback).
+If a helper script is added, it can be used like:
 
 ```bash
 python scripts/extract_youtube.py "https://youtube.com/watch?v=..."
@@ -98,28 +99,15 @@ description: Action verb + what + when to use (max 1024 chars)
 
 ```
 youtube-to-skill/           # github.com/yfe404/youtube-to-skill
-├── SKILL.md                 # Main skill (174 lines)
-│                            # - Workflow overview
-│                            # - Tool integration (Context7, WebSearch)
-│                            # - Quality checklist
-│
-├── reference.md             # Deep knowledge (289 lines)
-│                            # - How agents discover skills
-│                            # - Transformation patterns
-│                            # - Common mistakes
-│
+├── SKILL.md                 # Main skill instructions
+├── reference.md             # Deep knowledge and patterns
 ├── templates/
-│   └── skill_template.md    # Output template (94 lines)
-│
-├── scripts/
-│   ├── extract_youtube.py   # Transcript extractor (337 lines)
-│   └── requirements.txt     # Dependencies
-│
+│   └── skill_template.md    # Output template
 └── examples/
-    └── good_vs_bad.md       # Contrasting examples (354 lines)
+    └── good_vs_bad.md       # Contrasting examples
 ```
 
-**Total**: 1,250 lines of skill content
+Scripts and tests are not yet included; add them as needed.
 
 ## Installation
 
